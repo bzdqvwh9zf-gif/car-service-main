@@ -1,0 +1,17 @@
+/* Blog Content Styling - Preserve React Quill formatting exactly */
+/* Import React Quill styles - they will handle all formatting */
+@import 'react-quill-new/dist/quill.snow.css';
+
+.blog-content {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* Let React Quill's own styles handle everything */
+/* Only ensure images don't overflow */
+.blog-content img {
+  max-width: 100%;
+  height: auto;
+}
+
+
